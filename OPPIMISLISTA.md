@@ -1,7 +1,7 @@
 # Python Study Manager – Oppimislista
 
-**Päivitetty:** 10.11.2026  
-**Projekti:** `/mnt/projektit/github/python-study-manager`  
+**Päivitetty:** 18.11.2026
+**Projekti:** `/mnt/projektit/github/python-study-manager`
 **Opiskelumenetelmä:** teoria → oma toteutus → koodikatselmointi → virheen korjaus → testi → Git-commit.
 
 ## Opitut asiat
@@ -48,17 +48,31 @@
 - [ ] Funktiot (`def`) ja ohjelman jäsentäminen pienempiin osiin
 - [ ] Opiskelutietojen tallentaminen tiedostoon
 - [ ] Automaattiset testit (myöhempi kehityskohde)
-- [ ] README_EN.md:n päivittäminen uusinta ominaisuustilannetta vastaavaksi
-- [ ] Muutosten julkaisu GitHubiin (`git push`), kun paikallinen tila on tarkistettu
+
+## UTU / ViLLE / Metropolia – harjoituspankki
+
+Aiemmista 3–4 viikon opiskelukeskusteluista koottu tehtäväpankki on hakemistossa [`harjoitukset/`](harjoitukset/README.md).
+
+| Osio | Tiedosto | Sisältö |
+|---|---|---|
+| ViLLE-ohjelmointi | [TEHTAVAPANKKI.md](harjoitukset/ville-ohjelmointi/TEHTAVAPANKKI.md) | 17.11. tehtävät ja 11.–16.11. tehtäväaiheet |
+| ViLLE-teoria | [TEORIA.md](harjoitukset/ville-teoria/TEORIA.md) | `VILLE-T-001–007`, tunnus `T-002` vahvistamatta |
+| UTU/ViLLE-kertaukset | [KERTAUS.md](harjoitukset/utu-ville-kertaukset/KERTAUS.md) | Kertausaiheet ja 14.11. harjoitustilanne |
+| Metropolia Python | [HARJOITUSPANKKI.md](harjoitukset/metropolia/HARJOITUSPANKKI.md) | Metropolia-harjoitukset, tehtävätunnukset ja kierrokset |
+| Suoritushistoria | [SUORITUSHISTORIA.md](harjoitukset/SUORITUSHISTORIA.md) | Hyväksytyt omat harjoitukset, keskeneräiset ja erotus virallisiin suorituksiin |
+
+**Tärkeää:** tehtäväpankki on koottu aiemmin saatavilla olleista tehtävätiedoista. Se ei väitä sisältävänsä jokaisen alkuperäisen ViLLE- tai Metropolia-tehtävän sanatarkkaa tehtävänantoa. Virallinen oppilaitossuoritus ja ChatGPT-kertaus ovat erillisiä asioita.
 
 ## Avoimet huomiot
 
 1. `study_hours * 7` on päivittäisestä syötteestä laskettu ennuste; se ei tarkoita toteutunutta viikkosummaa.
 2. Kelpaamattomat numerosyötteet voivat keskeyttää ohjelman (`ValueError`), koska virheenkäsittely puuttuu.
 3. Tietoja ei vielä tallenneta pysyvästi.
-4. `while_harjoitus.py` ja `while_opiskelutunnit.py` ovat harjoitustiedostoja, eivät vielä Gitin seurannassa viimeisimmän tarkistuksen perusteella.
+4. `while_harjoitus.py` ja `while_opiskelutunnit.py` ovat harjoitustiedostoja, eivät olleet Gitin seurannassa viimeisimmän tässä keskustelussa nähdyn tarkistuksen perusteella.
 5. Testaus kattaa vahvistetut normaalikäytön tapaukset, ei vielä kaikkia poikkeustilanteita.
 
 ## Jatkamiskohta
 
 **PY-SM-20.4A:** selitä omin sanoin, mitä tapahtuu, kun käyttäjä kirjoittaa `kolme` lausekkeen `int(input(...))` syötteeksi. Seuraavaksi opetellaan `try` ja `except` yksi rivi kerrallaan ilman valmista ohjelmaratkaisua.
+
+Metropolian ja ViLLEn erilliset keskeneräiset tehtävät ovat tehtäväpankissa. Niitä ei lasketa valmiiksi ennen opiskelijan omia hyväksyttyjä ratkaisuja.
